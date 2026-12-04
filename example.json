@@ -1,0 +1,13 @@
+{
+  "pre_electric_net_kg": 1500,
+  "groups": [
+    {
+      "n": 4,
+      "energy": 4,
+      "energy_cap": 2,
+      "intensity_sum": 1000,
+      "intensity_floor": 0,
+      "intensity_cap": 500
+    }
+  ]
+}
